@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 🛡️ DIO Agent — Mentor de Cibersegurança
 
 > Seu mentor com Inteligência Artificial para aprender segurança de aplicações na [DIO](https://dio.me).
@@ -171,8 +170,3 @@ dio-agent/
     ├── glossary.md          Glossário de termos
     └── youcom-mcp.md        Como conectar a busca do You.com
 ```
-
-
-=======
-# curso-DIO-IA
->>>>>>> 8cdeaf9c0414d1419c884eddf068f68ffb59970c
