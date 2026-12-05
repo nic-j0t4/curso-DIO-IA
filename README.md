@@ -1,3 +1,9 @@
+<div align="center">
+<h1>GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades</h1>
+<a><img src="https://www.santander.pt/images/logo-santander.svg" alt="logo-santander" /></a>
+<a><img src="https://assets.dio.me/VTgUqMiPAIgvsFdSvgSnVAB5lrqnNxY_N8h8LknnQys/f:webp/q:80/w:120/L2Fzc2V0cy9kaW9tZS9sb2dvLWZ1bGwuc3Zn" alt="logo-santander" /></a>
+</div>
+
 # 🛡️ DIO Agent — Mentor de Cibersegurança
 
 > Seu mentor com Inteligência Artificial para aprender segurança de aplicações na [DIO](https://dio.me).
@@ -72,7 +78,7 @@ O harness da DIO é o **Hermes**. Siga a instalação na documentação oficial:
 
 ### 2️⃣ Baixe este projeto
 
-- **Com Git:** 
+- **Com Git:** ```git clone https://github.com/nic-j0t4/curso-DIO-IA.git```
 - **Sem Git:** no topo da página, clique em **Code**, depois em **Download ZIP**, e extraia a pasta.
 
 ### 3️⃣ Rode o Hermes na pasta certa
